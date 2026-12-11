@@ -1,5 +1,5 @@
 {% set name = "pydeck" %}
-{% set version = "0.9.3" %}
+{% set version = "0.9.4" %}
 {% set python_min = python_min|default("3.8") %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pydeck-{{ version }}.tar.gz
-  sha256: 695775cbfe51f5fdffbd9735ba469987fdc5efc96bc40a0ee4808170509c78b2
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pydeck-{{ version }}.tar.gz
+  sha256: 7ad76a43b1377c0a4b75564af054d087d4dfadfafdbbb0d82da7312d04b1b271
 
 build:
   script:
